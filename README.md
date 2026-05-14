@@ -80,7 +80,8 @@ install.packages(c("readr", "dplyr", "car", "survival", "survminer"))
 ## Author
 
 **Javier Luque Serrano**  
-Master’s in Bioinformatics  
+Master’s in Bioinformatics 
+European University of Madrid
 *Research Methodology I – Module 4, Unit 1, Activity 1*
 
 ---
